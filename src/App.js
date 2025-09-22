@@ -1,13 +1,13 @@
 import React from 'react';
 import Footer from './Footer';
 import './App.css';
-import Navbar from './Navbar';
+import NavigationBar from './NavigationBar';
 import FormSection from './FormSection';
 
 function App() {
   return (
     <React.Fragment>
-      <Navbar/>
+      <NavigationBar/>
       <FormSection/>
       <Footer/>
     </React.Fragment>
